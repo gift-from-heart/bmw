@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Anmol Keshari!</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0f1a;--panel:#121a2b;--text:#eef3fb;--mute:#9aa9c2;--m1:#81c4ff;--m2:#0066b1;--m3:#e4002b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 17px/1.6 Barlow,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.big{font-family:'Barlow Condensed',Impact,sans-serif;font-weight:800;line-height:1;letter-spacing:.5px}
+h2{font-size:clamp(36px,7vw,64px);margin-bottom:8px}
+section{padding:80px 20px;max-width:1100px;margin:auto}
+.sub{color:var(--mute);margin-bottom:32px;max-width:60ch}
+.stripes{display:flex;height:6px;width:120px;margin-bottom:16px}
+.stripes i{flex:1}.stripes i:nth-child(1){background:var(--m1)}.stripes i:nth-child(2){background:var(--m2)}.stripes i:nth-child(3){background:var(--m3)}
+
+/* ENTRY */
+#entry{position:fixed;inset:0;z-index:99;background:radial-gradient(circle at 50% 60%,#13213b,#05080f);display:grid;place-items:center;text-align:center;transition:transform 1s cubic-bezier(.7,0,.2,1)}
+#entry.gone{transform:translateY(-100%)}
+.roundel{width:150px;height:150px;border-radius:50%;border:6px solid #cfd6e2;background:conic-gradient(var(--m2) 0 25%,#fff 0 50%,var(--m2) 0 75%,#fff 0);box-shadow:0 0 60px #0066b1aa;animation:spin 1.6s cubic-bezier(.2,.8,.2,1) both;margin:0 auto 24px}
+@keyframes spin{from{transform:rotate(-720deg) scale(0)}to{transform:none}}
+#entry .big{font-size:clamp(40px,10vw,80px);animation:rise 1s .9s both}
+#entry p{color:var(--mute);animation:rise 1s 1.2s both}
+.lights{position:absolute;bottom:18%;left:0;right:0;height:80px;pointer-events:none}
+.lights b{position:absolute;bottom:0;width:90px;height:22px;border-radius:50%;background:#dff1ff;box-shadow:0 0 80px 30px #81c4ffaa;animation:glow 1.2s 1.6s both}
+.lights b:nth-child(1){left:calc(50% - 150px)}.lights b:nth-child(2){left:calc(50% + 60px)}
+@keyframes glow{from{opacity:0;transform:scaleX(.2)}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1}}
+button{font:800 22px 'Barlow Condensed',sans-serif;letter-spacing:1px;background:var(--m2);color:#fff;border:0;padding:14px 32px;border-radius:4px;cursor:pointer;border-bottom:4px solid var(--m3)}
+button:focus-visible{outline:3px solid var(--m1);outline-offset:3px}
+#enterBtn{margin-top:28px;animation:rise 1s 1.8s both}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;align-content:center;position:relative;max-width:none;padding:0}
+.hero .bg{position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 25%,#0a0f1a66),url("bmw%20(6).jpeg") center/cover}
+.hero .in{position:relative;padding:20px;max-width:1100px;margin:auto;width:100%}
+.hero h1{font-size:clamp(56px,14vw,150px)}
+.hero .name{color:var(--m1)}
+#count{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+#count div{background:#0a0f1acc;border-left:4px solid var(--m2);padding:8px 16px;min-width:80px}
+#count b{display:block;font:800 36px 'Barlow Condensed'}
+
+/* CAKE */
+.cakeWrap{text-align:center}
+svg.cake{width:min(340px,80vw)}
+.flame{transform-origin:50% 100%;animation:fl .3s infinite alternate}
+@keyframes fl{to{transform:scale(1.15,.9) rotate(4deg)}}
+.out .flame{display:none}
+.cakeWrap p{margin:16px 0}
+canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:50}
+
+/* COLLECTION */
+.rail{display:flex;gap:18px;overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory}
+.card{flex:0 0 min(320px,82vw);background:var(--panel);scroll-snap-align:start;border-radius:6px;overflow:hidden;border-top:4px solid var(--m2)}
+.card img{width:100%;height:210px;object-fit:cover;display:block}
+.card .t{padding:14px 16px}
+.card h3{font-size:28px}
+.card ul{list-style:none;padding:0;margin-top:8px;color:var(--mute);font-size:15px}
+.card li b{color:var(--text);font-weight:500}
+
+/* HISTORY */
+.tl{border-left:3px solid var(--m2);padding-left:22px;display:grid;gap:22px}
+.tl div{position:relative}
+.tl div::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--m3)}
+.tl h3{font-size:30px;color:var(--m1)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:36px}
+.facts div{background:var(--panel);padding:18px}
+.facts b{display:block;font:800 44px 'Barlow Condensed';color:var(--m1)}
+
+/* GARAGE */
+.garage{background:#05080f;max-width:none;position:relative;overflow:hidden}
+.garage>*{max-width:1100px;margin-left:auto;margin-right:auto}
+.bays{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.bay{position:relative;aspect-ratio:4/3;overflow:hidden;background:#111a2b;border-bottom:4px solid #1d2a44;cursor:zoom-in}
+.bay img{width:100%;height:100%;object-fit:cover;filter:brightness(.6);transition:.5s}
+.bay:hover img,.bay:focus img{filter:brightness(1.05);transform:scale(1.05)}
+.door{position:absolute;inset:0;background:repeating-linear-gradient(#2a3550 0 22px,#1e2740 22px 26px);transition:transform 1.4s cubic-bezier(.6,0,.2,1);z-index:2}
+.garage.open .door{transform:translateY(-101%)}
+#lb{position:fixed;inset:0;background:#000d;display:none;place-items:center;z-index:80;cursor:zoom-out}
+#lb.on{display:grid}#lb img{max-width:94vw;max-height:90vh}
+
+/* BOOT */
+.bootBox{perspective:1000px;max-width:520px;margin:20px auto 0;text-align:center}
+.trunk{position:relative;height:340px}
+.inside{position:absolute;inset:0;background:linear-gradient(#18243d,#0c1424);border:4px solid #26354f;border-radius:8px;padding:18px;overflow-y:auto;text-align:left}
+.inside p{padding:10px 0;border-bottom:1px solid #26354f}
+.inside p:last-child{border:0}
+.lid{position:absolute;inset:0;border-radius:8px;background:linear-gradient(#27324a,#171f33);border:4px solid #3a4a6b;transform-origin:top;transition:transform 1.3s cubic-bezier(.3,.7,.2,1);display:grid;place-items:center;z-index:2;backface-visibility:hidden}
+.lid .roundel{width:90px;height:90px;border-width:4px;animation:none;margin:0 0 10px}
+.open .lid{transform:rotateX(-115deg)}
+.bootBox>button{margin-top:22px}
+footer{text-align:center;padding:60px 20px;color:var(--mute)}
+
+/* EXTRA */
+#bar{position:fixed;top:0;left:0;height:4px;width:0;z-index:70;background:linear-gradient(90deg,var(--m1),var(--m2),var(--m3))}
+nav{position:fixed;top:4px;left:0;right:0;z-index:60;display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:#0a0f1acc;backdrop-filter:blur(8px)}
+nav a{color:var(--text);text-decoration:none;font:600 18px 'Barlow Condensed',sans-serif;padding:4px 12px;white-space:nowrap;border-radius:3px}
+nav a:hover,nav a:focus-visible{background:var(--m2);outline:none}
+.marq{overflow:hidden;background:var(--m2);border-block:4px solid var(--m3);white-space:nowrap}
+.marq div{display:inline-block;padding:10px 0;font:800 26px 'Barlow Condensed';animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.envs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.env{background:var(--panel);border:0;color:var(--text);text-align:center;padding:34px 18px;border-radius:6px;border-top:4px solid var(--m3);font:inherit;cursor:pointer;position:relative}
+.env:hover{transform:translateY(-4px)}
+.env .flap{width:110px;height:76px;margin:0 auto 14px;background:#f2f6fc;position:relative;border-radius:4px;overflow:hidden}
+.env .flap::before{content:"";position:absolute;left:0;right:0;top:0;height:46px;background:#cfd9ea;clip-path:polygon(0 0,100% 0,50% 100%)}
+.env .flap::after{content:"";position:absolute;left:calc(50% - 11px);top:28px;width:22px;height:22px;border-radius:50%;background:var(--m3)}
+.env h3{font-size:26px}.env small{color:var(--mute);display:block}
+#paper{position:fixed;inset:0;z-index:90;background:#000c;display:none;place-items:center;padding:16px}
+#paper.on{display:grid}
+#paper .sheet{background:#f6f1e4;color:#2b2418;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:30px 26px;border-radius:4px;font:500 19px/1.7 Georgia,serif;animation:rise .6s both;position:relative}
+#paper h3{font-size:32px;margin-bottom:12px;color:#0066b1}
+#paper .x{position:sticky;float:right;top:0;font-size:20px;padding:4px 12px;margin:-10px -8px 0 0}
+#paper .sig{margin-top:18px;font-style:italic}
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.fl{perspective:800px;height:170px;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+.fl i{display:block;position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d;font-style:normal}
+.fl.on i{transform:rotateY(180deg)}
+.fl b,.fl u{position:absolute;inset:0;display:grid;place-items:center;padding:16px;text-align:center;backface-visibility:hidden;text-decoration:none;border-radius:6px}
+.fl b{background:var(--panel);border-left:4px solid var(--m2);font:800 28px 'Barlow Condensed'}
+.fl u{background:var(--m2);transform:rotateY(180deg);font-size:16px}
+.qbox{background:var(--panel);padding:24px;border-radius:6px;max-width:640px}
+.qbox h3{font-size:30px;margin-bottom:16px}
+.qbox button.o{display:block;width:100%;text-align:left;margin:8px 0;font:500 18px Barlow;background:#1b2740;border:2px solid #26354f;border-radius:4px}
+.qbox button.good{background:#0c6b3a!important;border-color:#2fd37a!important}
+.qbox button.bad{background:#7a1426!important;border-color:var(--m3)!important}
+.pickBig{position:relative;margin-bottom:12px}
+.pickBig img{width:100%;max-height:480px;object-fit:cover;display:block;border-bottom:4px solid var(--m3)}
+.pickBig p{position:absolute;left:0;right:0;bottom:4px;padding:40px 16px 14px;background:linear-gradient(transparent,#0a0f1aee);font:800 clamp(24px,5vw,40px) 'Barlow Condensed'}
+.thumbs{display:flex;gap:8px;overflow-x:auto}
+.thumbs img{width:110px;height:76px;object-fit:cover;opacity:.55;cursor:pointer;border:3px solid transparent;flex:none}
+.thumbs img.on,.thumbs img:hover{opacity:1;border-color:var(--m1)}
+html{scroll-padding-top:56px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div id="entry">
+  <div>
+    <div class="roundel"></div>
+    <div class="big">THE ULTIMATE DRIVING MACHINE</div>
+    <p>Something fast is arriving for a very special BMW fan…</p>
+    <button id="enterBtn">START ENGINE</button>
+  </div>
+  <div class="lights"><b></b><b></b></div>
+</div>
+
+<canvas id="conf"></canvas>
+<div id="bar"></div>
+<nav><a href="#top">Home</a><a href="#letters">Letters</a><a href="#collection">Cars</a><a href="#garageSec">Garage</a><a href="#quiz">Quiz</a><a href="#wish">Wishes</a></nav>
+
+<section class="hero" id="top">
+  <div class="bg"></div>
+  <div class="in">
+    <div class="stripes"><i></i><i></i><i></i></div>
+    <p>Poush 26 · Birthday Edition</p>
+    <h1>Happy Birthday<br><span class="name" id="nm">Anmol Keshari</span></h1>
+    <div id="count"></div>
+  </div>
+</section>
+
+<div class="marq"><div>M3 · M4 · M5 · 7 SERIES · STRAIGHT-SIX · KIDNEY GRILLE · ULTIMATE DRIVING MACHINE · M3 · M4 · M5 · 7 SERIES · STRAIGHT-SIX · KIDNEY GRILLE · ULTIMATE DRIVING MACHINE · </div></div>
+
+<section class="cakeWrap" id="cake">
+  <h2>Make a wish</h2>
+  <p class="sub" style="margin-inline:auto">Light up, wish big, then blow out the candles.</p>
+  <svg class="cake" id="cakeSvg" viewBox="0 0 300 260">
+    <ellipse cx="150" cy="238" rx="130" ry="14" fill="#000" opacity=".4"/>
+    <rect x="30" y="150" width="240" height="85" rx="10" fill="#0066b1"/>
+    <rect x="30" y="150" width="240" height="14" fill="#81c4ff"/>
+    <rect x="30" y="164" width="240" height="8" fill="#fff"/>
+    <rect x="30" y="172" width="240" height="8" fill="#e4002b"/>
+    <rect x="60" y="100" width="180" height="55" rx="10" fill="#f2f6fc"/>
+    <rect x="60" y="100" width="180" height="10" fill="#81c4ff"/>
+    <text x="150" y="140" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="30" fill="#0a0f1a">HAPPY BIRTHDAY</text>
+    <g fill="#cfd6e2"><rect x="95" y="70" width="8" height="30"/><rect x="146" y="70" width="8" height="30"/><rect x="197" y="70" width="8" height="30"/></g>
+    <g fill="#ffb300"><path class="flame" d="M99 66c-9-10-3-18 0-26 3 8 9 16 0 26z"/><path class="flame" d="M150 66c-9-10-3-18 0-26 3 8 9 16 0 26z"/><path class="flame" d="M201 66c-9-10-3-18 0-26 3 8 9 16 0 26z"/></g>
+  </svg>
+  <p><button id="blow">BLOW THE CANDLES</button></p>
+</section>
+
+<section id="letters">
+  <div class="stripes"><i></i><i></i><i></i></div>
+  <h2>Letters for Anmol</h2>
+  <p class="sub">Three sealed envelopes. Tap one to open it.</p>
+  <div class="envs" id="envs"></div>
+</section>
+
+<section id="reasons">
+  <div class="stripes"><i></i><i></i><i></i></div>
+  <h2>Why you're a legend</h2>
+  <p class="sub">Tap a card to flip it.</p>
+  <div class="flips" id="flips"></div>
+</section>
+
+<section id="collection">
+  <div class="stripes"><i></i><i></i><i></i></div>
+  <h2>The Collection</h2>
+  <p class="sub">Seven legends. Swipe sideways. (Prices are rough new-car figures and change by country.)</p>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section id="history">
+  <div class="stripes"><i></i><i></i><i></i></div>
+  <h2>Where it all began</h2>
+  <p class="sub">The short story of the blue-and-white roundel.</p>
+  <div class="tl">
+    <div><h3>1916</h3>Bayerische Flugzeug-Werke is founded in Munich, building aircraft engines. The roundel is inspired by a spinning propeller against the sky.</div>
+    <div><h3>1923</h3>The first BMW motorcycle, the R32, arrives.</div>
+    <div><h3>1928</h3>BMW builds its first car, the Dixi-based 3/15.</div>
+    <div><h3>1972</h3>BMW M GmbH is created, the racing department that gives us the letter M.</div>
+    <div><h3>1986</h3>The first M3 (E30) is launched, a track hero for the road.</div>
+    <div><h3>2020 – today</h3>The giant kidney grille era: G80 M3, G82 M4 and the electric i7.</div>
+  </div>
+  <div class="facts">
+    <div><b id="yrs">110</b>years of BMW</div>
+    <div><b>6</b>cylinders, the straight-six soul</div>
+    <div><b>503</b>hp in an M3 / M4 Competition</div>
+    <div><b>617</b>hp in an M5 Competition</div>
+  </div>
+</section>
+
+<section class="garage" id="garageSec">
+  <div class="stripes"><i></i><i></i><i></i></div>
+  <h2>The Dream Garage</h2>
+  <p class="sub">Tap a car to see it big.</p>
+  <div class="bays" id="bays"></div>
+  <div class="door" style="display:none"></div>
+</section>
+
+<section id="quiz">
+  <div class="stripes"><i></i><i></i><i></i></div>
+  <h2>BMW quiz</h2>
+  <p class="sub">Four questions. A true fan should get them all.</p>
+  <div class="qbox" id="qbox"></div>
+</section>
+
+<section id="pick">
+  <div class="stripes"><i></i><i></i><i></i></div>
+  <h2>Choose your birthday ride</h2>
+  <p class="sub">Pick any car. It's yours for the day.</p>
+  <div class="pickBig"><img id="pbImg" alt=""><p id="pbTxt"></p></div>
+  <div class="thumbs" id="thumbs"></div>
+</section>
+
+<section id="wish">
+  <div class="stripes"><i></i><i></i><i></i></div>
+  <h2>One last surprise</h2>
+  <p class="sub">Open the boot. Your birthday wishes are inside.</p>
+  <div class="bootBox" id="boot">
+    <div class="trunk">
+      <div class="inside" id="wishes"></div>
+      <div class="lid"><div><div class="roundel"></div><div class="big" style="font-size:34px">BMW</div></div></div>
+    </div>
+    <button id="openBoot">OPEN THE BOOT</button>
+  </div>
+</section>
+
+<footer>Made with love, horsepower and a lot of rev-matching. Happy Birthday!</footer>
+
+<div id="lb"><img alt=""></div>
+
+<script>
+// ===== EDIT THESE =====
+const NAME = "Anmol Keshari";         // his name
+const FROM = "Your friend";           // sign-off on the letters: change to your name
+const BIRTHDAY = "2027-01-10T00:00:00"; // 26 Poush 2083 BS is about 10 Jan 2027. Change if the date differs.
+const BORN_BMW = 1916;
+const CARS = [
+ {img:"bmw (1).jpeg", n:"BMW M4 Competition", y:"2021 (G82)", e:"3.0L twin-turbo inline-6, 503 hp", p:"about $85,000"},
+ {img:"bmw (2).jpeg", n:"BMW 7 Series", y:"2022 (G70)", e:"4.4L twin-turbo V8 (760i), 536 hp", p:"about $110,000"},
+ {img:"bmw (3).jpeg", n:"BMW M3 Competition", y:"2021 (G80)", e:"3.0L twin-turbo inline-6, 503 hp", p:"about $85,000"},
+ {img:"bmw (4).jpeg", n:"BMW M5 Competition", y:"2021 (F90 LCI)", e:"4.4L twin-turbo V8, 617 hp", p:"about $110,000"},
+ {img:"bmw (5).jpeg", n:"BMW M3 (E36)", y:"1992 – 1999", e:"3.0L inline-6, about 286 hp (Europe)", p:"classic, priceless now"},
+ {img:"bmw (6).jpeg", n:"BMW M3 Competition Touring", y:"2022 (G81)", e:"3.0L twin-turbo inline-6, 503 hp", p:"about $100,000"},
+ {img:"bmw (7).jpeg", n:"BMW M4 Competition", y:"2021 (G82)", e:"3.0L twin-turbo inline-6, 503 hp", p:"about $85,000"}
+];
+const WISHES = [
+ "Happy Birthday! May your year run smoother than a freshly tuned straight-six.",
+ "Wishing you full tanks, empty roads and green lights all the way.",
+ "May every day feel like a first drive in a brand-new M car.",
+ "Here's to more horsepower, more adventures and zero traffic.",
+ "You are the true BMW legend: sharp, bold and unstoppable. Keep driving your dreams!",
+ "May life give you perfect launches and soft landings. Happy Birthday!",
+ "Today you're the Ultimate Driving Machine. Enjoy the ride!",
+ "Happy Birthday, Anmol Keshari! May every road lead you somewhere amazing.",
+ "Stay fast, stay humble, stay legendary. Many happy returns of the day!"
+];
+// =======================
+const $=s=>document.querySelector(s);
+const src=f=>encodeURI(f);
+$('#nm').textContent=NAME;
+$('#yrs').textContent=new Date().getFullYear()-BORN_BMW;
+
+// engine rev sound
+function rev(){try{const a=new(window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain(),f=a.createBiquadFilter();
+ o.type='sawtooth';f.type='lowpass';f.frequency.value=500;o.connect(f);f.connect(g);g.connect(a.destination);
+ const t=a.currentTime;o.frequency.setValueAtTime(45,t);o.frequency.exponentialRampToValueAtTime(190,t+.9);o.frequency.exponentialRampToValueAtTime(70,t+1.6);
+ g.gain.setValueAtTime(.001,t);g.gain.exponentialRampToValueAtTime(.3,t+.3);g.gain.exponentialRampToValueAtTime(.001,t+1.7);o.start();o.stop(t+1.8)}catch(e){}}
+$('#enterBtn').onclick=()=>{rev();$('#entry').classList.add('gone');setTimeout(()=>confetti(120),900)};
+
+// countdown
+function tick(){let d=new Date(BIRTHDAY)-new Date();
+ if(d<=0){$('#count').innerHTML='<div><b>TODAY!</b>It is your day</div>';return}
+ const v=[['days',864e5],['hrs',36e5],['min',6e4],['sec',1e3]];
+ $('#count').innerHTML=v.map(([l,m])=>{const n=Math.floor(d/m);d%=m;return `<div><b>${n}</b>${l}</div>`}).join('')}
+tick();setInterval(tick,1000);
+
+// cards + garage
+$('#rail').innerHTML=CARS.map(c=>`<div class="card"><img src="${src(c.img)}" alt="${c.n}"><div class="t"><h3>${c.n}</h3><ul><li>Made: <b>${c.y}</b></li><li>Engine: <b>${c.e}</b></li><li>Price: <b>${c.p}</b></li></ul></div></div>`).join('');
+$('#bays').innerHTML=CARS.map((c,i)=>`<div class="bay" tabindex="0" data-i="${i}"><img src="${src(c.img)}" alt="${c.n}"></div>`).join('');
+document.querySelectorAll('.bay').forEach(b=>{const open=()=>{$('#lb img').src=b.querySelector('img').src;$('#lb').classList.add('on')};b.onclick=open;b.onkeydown=e=>{if(e.key==='Enter')open()}});
+$('#lb').onclick=()=>$('#lb').classList.remove('on');
+
+// wishes
+$('#wishes').innerHTML=WISHES.map(w=>`<p>${w}</p>`).join('');
+$('#openBoot').onclick=function(){const b=$('#boot');b.classList.toggle('open');this.textContent=b.classList.contains('open')?'CLOSE THE BOOT':'OPEN THE BOOT';if(b.classList.contains('open')){rev();confetti(160)}};
+$('.lid').onclick=()=>$('#openBoot').click();
+
+// candles
+$('#blow').onclick=()=>{$('#cakeSvg').classList.add('out');confetti(200)};
+
+// confetti
+const cv=$('#conf'),cx=cv.getContext('2d');let P=[],run=false;
+function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
+function confetti(n){const cols=['#81c4ff','#0066b1','#e4002b','#fff'];
+ for(let i=0;i<n;i++)P.push({x:Math.random()*cv.width,y:-10,vx:Math.random()*4-2,vy:Math.random()*4+2,s:Math.random()*8+4,c:cols[i%4],r:Math.random()*6});
+ if(!run){run=true;loop()}}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.r+=.1;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(0,0,p.s,p.s/2);cx.restore()});
+ P=P.filter(p=>p.y<cv.height+20);if(P.length)requestAnimationFrame(loop);else run=false}
+
+
+// ===== letters =====
+const LETTERS=[
+ {t:"Open on your birthday",s:"For the day you turn a year older",b:`Dear ${NAME},\n\nHappy Birthday! Another year older means another year of stories, laughs and a new list of cars to dream about. I hope today feels like a perfect drive: smooth roads, a loud exhaust and no one in a hurry to end it.\n\nThank you for being someone who is always up for a good conversation, especially if it starts with the words "have you seen the new M?". Your passion for BMW is contagious, and honestly, you make everyone around you care about cars a little more.\n\nMay this year bring you everything you are working for.`},
+ {t:"Things I appreciate",s:"Why you're a good friend",b:`${NAME},\n\nSome people are loud about their dreams and some quietly chase them. You do both, with the same energy you bring to a car meet.\n\nI appreciate that you are real with people, that you show up, and that you make ordinary days more fun. I also appreciate your taste. The kidney grille, the straight-six and the blue-and-white roundel all make sense because you love them so much.\n\nI'm lucky to know you, and I hope you know how much you matter.`},
+ {t:"For the road ahead",s:"My wishes for your next year",b:`Dear ${NAME},\n\nHere is what I wish for you: strong health, good people around you, success that you can feel proud of, and one day a key in your hand with a roundel on it.\n\nWhen the road gets rough, remember that every great engine is built through patience and a lot of testing. Keep going. Keep learning. Keep being yourself.\n\nEnjoy every single mile of this year. I'll be cheering for you the whole way.`}];
+$('#envs').innerHTML=LETTERS.map((l,i)=>`<button class="env" data-i="${i}"><div class="flap"></div><h3>${l.t}</h3><small>${l.s}</small></button>`).join('');
+const pap=document.createElement('div');pap.id='paper';pap.innerHTML='<div class="sheet"><button class="x" aria-label="Close">X</button><h3></h3><div class="txt"></div><div class="sig"></div></div>';document.body.appendChild(pap);
+let tw;
+function openLetter(i){const l=LETTERS[i];pap.querySelector('h3').textContent=l.t;pap.querySelector('.sig').textContent='';
+ const el=pap.querySelector('.txt');el.style.whiteSpace='pre-wrap';el.textContent='';pap.classList.add('on');clearInterval(tw);let k=0;
+ tw=setInterval(()=>{el.textContent=l.b.slice(0,k+=3);if(k>=l.b.length){clearInterval(tw);el.textContent=l.b;pap.querySelector('.sig').textContent='With love, '+FROM}},18)}
+document.querySelectorAll('.env').forEach(b=>b.onclick=()=>openLetter(+b.dataset.i));
+pap.onclick=e=>{if(e.target===pap||e.target.classList.contains('x')){clearInterval(tw);pap.classList.remove('on')}};
+addEventListener('keydown',e=>{if(e.key==='Escape'){pap.classList.remove('on');$('#lb').classList.remove('on')}});
+
+// ===== reasons =====
+const REASONS=[["Passion","You love BMW with your whole heart, and it shows."],["Loyal","A friend who really shows up."],["Dreamer","You aim high and then work toward it."],["Stylish","Taste in cars, taste in everything."],["Funny","You can turn a boring day around."],["Hard worker","You don't give up when it gets tough."],["Kind","Good people are rarer than M5s."],["Legend","Simply one of a kind, just like an E36 M3."]];
+$('#flips').innerHTML=REASONS.map(r=>`<button class="fl"><i><b>${r[0]}</b><u>${r[1]}</u></i></button>`).join('');
+document.querySelectorAll('.fl').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+
+// ===== quiz =====
+const QZ=[["What does BMW stand for?",["Bavarian Motor Works (Bayerische Motoren Werke)","British Motor Wheels","Berlin Machine Works"],0],
+["What does the M in BMW M stand for?",["Master","Motorsport","Max"],1],
+["What is BMW's famous front grille nicknamed?",["Kidney grille","Shark mouth","Honeycomb"],0],
+["Which city is BMW headquartered in?",["Berlin","Stuttgart","Munich"],2]];
+let qi=0,sc=0;
+function showQ(){const box=$('#qbox');
+ if(qi>=QZ.length){box.innerHTML=`<h3>You scored ${sc} / ${QZ.length}</h3><p>${sc==QZ.length?'Perfect! A true BMW legend.':'Nice try! Real fans never stop learning.'}</p><button id="again" style="margin-top:14px">PLAY AGAIN</button>`;
+  if(sc==QZ.length)confetti(200);$('#again').onclick=()=>{qi=0;sc=0;showQ()};return}
+ const q=QZ[qi];box.innerHTML=`<h3>${qi+1}. ${q[0]}</h3>`+q[1].map((o,i)=>`<button class="o" data-i="${i}">${o}</button>`).join('');
+ box.querySelectorAll('.o').forEach(b=>b.onclick=()=>{const ok=+b.dataset.i===q[2];if(ok)sc++;
+  box.querySelectorAll('.o').forEach((x,i)=>{x.disabled=true;if(i===q[2])x.classList.add('good')});if(!ok)b.classList.add('bad');
+  setTimeout(()=>{qi++;showQ()},1100)})}
+showQ();
+
+// ===== birthday ride picker =====
+$('#thumbs').innerHTML=CARS.map((c,i)=>`<img src="${src(c.img)}" alt="${c.n}" data-i="${i}">`).join('');
+function pickCar(i){$('#pbImg').src=src(CARS[i].img);$('#pbImg').alt=CARS[i].n;$('#pbTxt').textContent=`${CARS[i].n}: your birthday ride, ${NAME.split(' ')[0]}!`;
+ document.querySelectorAll('.thumbs img').forEach((t,k)=>t.classList.toggle('on',k===i))}
+document.querySelectorAll('.thumbs img').forEach(t=>t.onclick=()=>{pickCar(+t.dataset.i);rev()});
+pickCar(0);
+
+// ===== scroll progress =====
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+// garage door opens when visible
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){$('#garageSec').classList.add('open');o.disconnect()}},{threshold:.2}).observe($('#garageSec'));
+</script>
+</body>
+</html>
